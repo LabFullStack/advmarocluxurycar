@@ -121,8 +121,8 @@ const Footer: React.FC = () => {
                 </div>
                 <div className="text-[13px] text-gray-400 leading-relaxed group-hover:text-white transition-colors">
                   <p className="font-black text-white text-[9px] uppercase tracking-widest mb-1">Agadir Terminal</p>
-                  RESIDENCE YASMINE 7 éme Etage<br />
-                  BLOC B1 N° 41 QI Agadir, Maroc
+                  MAG RDC N 323 AMAL 4 CYM,<br />
+                  Rabat
                 </div>
               </div>
               <div className="flex gap-4 items-center group">
