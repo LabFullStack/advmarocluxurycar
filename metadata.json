@@ -1,0 +1,7 @@
+{
+  "name": "adv maroc luxury car",
+  "description": "Professional SaaS car-rental platform for seamless vehicle booking and management in Agadir, Morocco.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
