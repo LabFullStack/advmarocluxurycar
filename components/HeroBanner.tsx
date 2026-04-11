@@ -57,7 +57,7 @@ const HeroBanner: React.FC = () => {
                 className="px-8 py-5 bg-amber-500 text-gray-950 rounded-xl font-black text-[13px] uppercase tracking-widest hover:bg-gray-950 hover:text-amber-500 transition-all shadow-2xl shadow-amber-500/20 active:scale-95 flex items-center justify-center gap-4"
               >
                 VIP Transfer
-                <i className="fas fa-crown text-xs"></i>
+                <i className="fas fa-crown text-xs text-blue-500"></i>
               </button>
 
               <button 

@@ -80,7 +80,7 @@ const Navbar: React.FC<NavbarProps> = ({ user, onLogout }) => {
               <span>Agadir Main Terminal</span>
             </div>
             <div className="flex items-center gap-2 px-3 py-1 bg-gray-900 rounded-full border border-gray-800 shadow-sm transition-transform hover:scale-105 duration-300">
-              <div className="w-1.5 h-1.5 bg-emerald-500 rounded-full animate-pulse shadow-[0_0_8px_rgba(16,185,129,0.6)]"></div>
+              <div className="w-1.5 h-1.5 bg-blue-500 rounded-full animate-pulse shadow-[0_0_8px_rgba(16,185,129,0.6)]"></div>
               <span className="text-[9px] font-black text-white uppercase tracking-widest">Support Active 24/7</span>
             </div>
           </div>
