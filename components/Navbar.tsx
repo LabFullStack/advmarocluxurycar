@@ -50,7 +50,7 @@ const Navbar: React.FC<NavbarProps> = ({ user, onLogout }) => {
   const navLinks = [
     { name: t('home'), path: l('/home') },
     { name: t('fleet'), path: l('/cars') },
-    { name: 'VIP Services', path: l('/vip'), icon: 'fa-crown text-amber-500' },
+    { name: 'VIP Services', path: l('/vip'), icon: 'fa-crown text-blue-500' },
     { name: t('about'), path: l('/about') },
     { name: t('contact'), path: l('/contact') }
   ];
