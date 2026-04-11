@@ -70,7 +70,7 @@ const Navbar: React.FC<NavbarProps> = ({ user, onLogout }) => {
             <div className="w-px h-3 bg-gray-200"></div>
             <a href="mailto:advmaroc.luxurycar@outlook.com" className="flex items-center gap-2 text-[11px] font-bold text-gray-500 hover:text-blue-600 transition-colors">
               <i className="fas fa-envelope text-blue-500"></i>
-              <span>advmaroc.luxurycar@outlook.com</span>
+              <span>nlh_adv@advmarocluxurycar.com</span>
             </a>
           </div>
           

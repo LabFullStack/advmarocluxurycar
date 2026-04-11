@@ -139,7 +139,7 @@ const Footer: React.FC = () => {
                   <i className="fas fa-envelope text-xs"></i>
                 </div>
                 <p className="text-gray-400 text-[13px] font-bold group-hover:text-white transition-colors">
-                  advmaroc.luxurycar@outlook.com
+                  nlh_adv@advmarocluxurycar.com
                 </p>
               </div>
             </div>

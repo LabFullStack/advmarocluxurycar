@@ -205,8 +205,8 @@ const VIPReservation: React.FC = () => {
                  
                  <div className="pt-12 border-t border-white/10 mt-16">
                     <div className="flex items-center gap-3 mb-4">
-                       <div className="w-2 h-2 bg-emerald-500 rounded-full animate-pulse"></div>
-                       <span className="text-[9px] font-black text-emerald-500 uppercase tracking-widest">Global Node Active</span>
+                       <div className="w-2 h-2 bg-amber-500 rounded-full animate-pulse"></div>
+                       <span className="text-[9px] font-black text-amber-500 uppercase tracking-widest">Global Node Active</span>
                     </div>
                     <p className="text-[9px] font-black text-gray-600 uppercase tracking-widest leading-relaxed">
                        ADV MAROC LUXURY CAR Concierge supports operations in all regions of the Kingdom.
